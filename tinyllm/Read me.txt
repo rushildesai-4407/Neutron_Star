@@ -1,0 +1,27 @@
+Read me
+
+todo
+create check.md file
+
+Terminology
+
+- LLM: A neural network trained to predict the next token (piece of text).
+- Pretrained model: A model that already knows language from previous training.
+- Fine-tuning: Further training a pretrained model on your particular information.
+- SFT: Supervised Fine-Tuning. Training using input-output examples.
+- LoRA: A technique that trains a small number of additional parameters rather than modifying all the original model parameters.
+- Inference: Asking your trained model questions and generating answers.
+
+three possible models:
+- SmolLM2-135M
+- SmolLM2-360M
+- Qwen2.5-0.5B
+
+Folder	What goes inside
+data/raw	             Original datasets
+data/processed	             Cleaned and formatted data
+models	                     Model checkpoints and adapters
+scripts	                     Python programs
+results/baseline	     Results before training
+results/training	     Results after training
+configs	                     Training configurations
