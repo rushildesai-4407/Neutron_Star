@@ -3,6 +3,10 @@ Read me
 todo
 create check.md file
 
+
+
+https://share.gemini.google/IqxXwKrQxkEz
+
 Terminology
 
 - LLM: A neural network trained to predict the next token (piece of text).
